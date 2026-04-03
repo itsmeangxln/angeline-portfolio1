@@ -30,7 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
             <div>
               <p className="font-bold">Angeline Morales</p>
-              <p className="text-sm text-gray-500">Gabi, Cordova</p>
+              <p className="text-sm text-black-500">Gabi, Cordova</p>
             </div>
             <div>
               <p className="font-bold mb-2">Pages</p>
@@ -51,7 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </ul>
             </div>
           </div>
-          <p className="text-center text-sm text-gray-400">© 2026 Angeline Morales / All rights reserved.</p>
+          <p className="text-center text-sm text-black-400">© 2026 Angeline Morales / All rights reserved.</p>
         </footer>
       </body>
     </html>

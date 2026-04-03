@@ -9,7 +9,7 @@ export default function About() {
         <div className="flex-1 space-y-8">
           <div>
             <h2 className="text-2xl font-bold flex items-center gap-2 mb-4"><Mail /> About Me</h2>
-            <p className="text-gray-600">I am a passionate BSIT student, specializing in programming. I love creating clean, functional, and user-friendly web applications.</p>
+            <p className="text-black-600">I am a passionate BSIT student, specializing in programming. I love creating clean, functional, and user-friendly web applications.</p>
           </div>
           
           <div>

@@ -1,3 +1,4 @@
+import Image from "next/image"; 
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 
@@ -7,11 +8,11 @@ export default function Home() {
       {/* Hero Section */}
       <section className="flex flex-col md:flex-row items-center gap-12 mb-20">
         <div className="w-48 h-48 bg-gray-200 rounded-lg flex items-center justify-center">
-          <span className="text-gray-400 text-4xl">👤</span>
+          <Image src="/images/angeline.jpeg" alt="Profile Picture" width={150} height={150} className="rounded-lg w-full h-full object-cover" />
         </div>
         <div>
           <h2 className="text-4xl font-bold mb-4">Hi! I'm Angeline</h2>
-          <p className="text-gray-600 mb-6 max-w-md">
+          <p className="text-black-600 mb-6 max-w-md">
             I am a passionate BSIT student specializing in programming and creating clean, functional web applications.
           </p>
           <div className="flex gap-4 mb-6 font-bold text-sm">

@@ -2,7 +2,7 @@ export default function Contact() {
   return (
     <div className="max-w-6xl mx-auto px-6 py-12 text-center">
       <h2 className="text-4xl font-bold mb-2">Let's Create Together!</h2>
-      <p className="text-gray-500 mb-12">Just contact me at the following</p>
+      <p className="text-black-500 mb-12">Just contact me at the following</p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-16 text-left">
         <div className="space-y-6">
